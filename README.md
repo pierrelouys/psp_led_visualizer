@@ -1,4 +1,4 @@
-# psp_led_visualizer
+# PSP LED Visualizer
 
 I saw *Cotton* light up the LEDs of an X68000 in [this video](https://www.youtube.com/live/dVGxQSos9WU?t=9630) and figured the good old PSP could do that too. It can.
 
